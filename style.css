@@ -1,0 +1,17 @@
+body{background:#f5f7fb;}
+.card-round{border-radius:14px;}
+.kpi{border-radius:16px; color:#fff; padding:18px;}
+.kpi .kpi-title{opacity:.95;}
+.kpi .kpi-num{font-size:2rem; font-weight:800;}
+.kpi-blue{background:linear-gradient(135deg,#2563eb,#3b82f6);}
+.kpi-amber{background:linear-gradient(135deg,#b45309,#f59e0b);}
+.kpi-purple{background:linear-gradient(135deg,#7c3aed,#8b5cf6);}
+.kpi-green{background:linear-gradient(135deg,#059669,#10b981);}
+.badge-status{font-size:.85rem;}
+.table thead th{background:#f1f5f9;}
+.section-title{border-left:6px solid #6d28d9; padding-left:12px;}
+.tile{border:1px solid #e5e7eb; border-radius:14px; padding:16px; background:#fff;}
+.tile .num{font-size:1.6rem; font-weight:800; color:#0f172a;}
+.footer-dark{background:#0f172a; color:#cbd5e1;}
+.footer-dark a{color:#cbd5e1; text-decoration:none;}
+

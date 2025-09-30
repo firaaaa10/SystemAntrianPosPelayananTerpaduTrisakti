@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "proyek-magang-473204",
+  "private_key_id": "9d190fe1a4ae5d45f85bbb470bc9906d32188085",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQD6B+EuB5M2nmP1\nn7ybB7cgaCZcli9/CE4mf/3LVipJ2pMME705FDkA56tQO2IpvLNBdw3ao/WWg+J9\n42XqgW0Wlw4AMNuAqpAlUc3+z8c6HOtCFi4UuJP1+pLcPc//DplLmeYxrlrlnCU9\nePUXsV7AcpnKr4GC9e4bSNB075zHl19qzRXfbI7adKaTQME9bHzmsDdQm5xDqSR7\ngtdIo1/Z0avvudti+N+VW/vuQgNo0iQm1qq0NeisQeFQBW1jNN1v3Z0i2PXmw0ZL\nUzvCbStsrxpI33S1h9aPhg86gtBJVRVtaGE2j/lpZ650uuF873WuDHnsZ+NPK1hJ\nS7KN/IEpAgMBAAECggEAHZvrRbkt7MzrB35oJm/Odu7+g/5hF4kTQCnuEzNcBKz2\ntvprcSP88Cd/ORwfLtQi4kDICjlabv2lR8UzH4c+NOukg89FX0JTmafLXj6a2D3u\nekAIKvoEw59t3tkPFaRT8QkDoqSELSbFnjcBx1GA6AdqQP9xteGL1f1UelSZ22TM\nwlpvFsTdTt/uZeuqWSOedzhSDihnB1BLc3seTqg6FtkyicIm/pm1IuwMHiiI4S5l\nDDeMimLkS4cpuP/GFllmmnPziiYs9kHi6xlSmdZ0gkfJYZfKpHvqMuRFrG7t+tQH\nmviG+v11+RSshwtbptAr0j0jM5nJMk0agDEec+qGBQKBgQD/OAF9J7t8IdlW39yK\nB6IPn7ZnRuKjQ16Pt4KD1qpwmTt8wUR8DKsNj/5lHoUmcICHYIKvnLSwKkpGchPd\nrq5XoN1AzcGn4TacpftjkMxx5w2o6s9JR5Oj8P9trlywbAUvlBqseI9Qr0kA8Odc\nhcT82CiVYMMCPG9M+xGkAeP34wKBgQD6y87yTJ9bft/QJqP3uDdbmjSEhL4+gsVk\nx3qcJwt7Ezjjg6uK60ar1gaBmFVraRZDmEsuhKwcwMoTp4BRyZZKklKo2vSRQ8PX\nbh4YzpqLhBqCtIuX6NbZ5RD0DcMFx+/tzF5uZnHVVqW7rMxFyvAy5JHxQOZDVXy3\n+X/uhGk4gwKBgQDZXNGnzhcXeZypKK+jvyx/Mf8fpnePpOj8bcZyknlGvLq1XcT+\nAawNOP3pET1Fp7tPkRq8hjI9d0cbCD1zKDrD1vWZI6QzXtQsRhD8k24L9ETmAFXa\ni2Nq1O42c7Htb5JbG0A8c9FbXm5GpuXlHujOjyrBTk/Hr8D7RzmW/SUzEQKBgQCB\n4JfcLMf95vda4RfaymCIpJP76I5o6un0ZcVeJm4wn2S/lcl5WJwxktWtuUjLJhGs\nkaqlfXlwLnq3sO+n60BUf/Akl7c9nx1FbDZT3HJ2O8RK2drMoXzaPGEKMjJDxSXA\nPSzN+WmL9KJBTZw/rHe1s17M1DIqvpOm5qNUzud6pwKBgHNW+fQgB4AE7a2F9mbZ\nSy+RrlQHh8sU5U/L83Rv95CxT0lVjrvOtzgLpyxUqkEM66BkqBQ6kaYO9eFQ7pME\nRCjOL7M6xMw3d/qaz1LbV805LrL4uR4Gf15YXjNvWshnzPg/J8KJ9Gq84nHV7kOP\n0/VmP+VIF4ex1J5+DwtGl8gE\n-----END PRIVATE KEY-----\n",
+  "client_email": "antrian@proyek-magang-473204.iam.gserviceaccount.com",
+  "client_id": "113966517873466913733",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/antrian%40proyek-magang-473204.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
