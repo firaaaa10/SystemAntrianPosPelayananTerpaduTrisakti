@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Antrian Trisakti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h2>Sistem Antrian Trisakti</h2>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="layanan.html">Informasi Layanan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+        <li><a href="login.html">Dashboard Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-antrian">
+      <h3>Pendaftaran Antrian</h3>
+      <form action="proses_daftar.php" method="POST">
+        <label>Nama Perusahaan *</label>
+        <input type="text" name="perusahaan" required>
+        
+        <label>Nama Kapal *</label>
+        <input type="text" name="kapal" required>
+
+        <label>Jenis Layanan *</label>
+        <select name="layanan" required>
+          <option value="">-- Pilih --</option>
+          <option value="COP">COP</option>
+          <option value="SSCC/SSCEC">SSCC/SSCEC</option>
+          <option value="SP3K">SP3K</option>
+          <option value="PHQC">PHQC</option>
+          <option value="PHQC 14 HARI">PHQC 14 HARI</option>
+          <option value="BUKU KESEHATAN">Buku Kesehatan</option>
+        </select>
+
+        <label>Tanggal Pelayanan *</label>
+        <input type="date" name="tanggal" required>
+
+        <button type="submit">Daftar Antrian</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Sistem Antrian Trisakti - BKK Banjarmasin</p>
+  </footer>
+</body>
+</html>
